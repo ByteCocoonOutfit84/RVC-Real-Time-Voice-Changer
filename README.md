@@ -24,4 +24,4 @@
 ## Download & Releases
 
 Get the latest version of the application, check out recent updates, and download installation packages on our [Releases page](../../releases).
-                                     
+                                      
